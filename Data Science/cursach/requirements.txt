@@ -1,0 +1,10 @@
+opencv-python
+yt-dlp
+easyocr
+openai-whisper
+ultralytics
+torch
+torchvision
+groq
+moviepy
+imageio-ffmpeg
